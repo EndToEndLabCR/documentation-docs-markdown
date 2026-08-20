@@ -38,7 +38,7 @@ A centralized repository for relevant documentation, guides, and best practices.
 ```sh
 # Clone the repository
 git clone https://github.com/your-username/documentation.git
-cd documentation
+cd documentation-docs-markdown
 ```
 
 ## 🔗 Important Links
